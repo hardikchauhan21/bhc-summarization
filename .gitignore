@@ -1,0 +1,20 @@
+# MIMIC-IV data and anything derived from it must never be committed
+# (PhysioNet Credentialed Health Data Use Agreement).
+data/
+results/
+outputs/
+*.csv
+*.csv.gz
+*.json
+*.jsonl
+*.xlsx
+*.parquet
+mimic*
+
+# Python / OS
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
